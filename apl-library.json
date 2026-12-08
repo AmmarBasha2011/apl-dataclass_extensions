@@ -1,0 +1,20 @@
+{
+  "name": "dataclass_extensions",
+  "package": "dataclass-extensions",
+  "version": "1.0.0",
+  "title": "مكتبة dataclass_extensions — مكتبة dataclass_extensions للغة APL للغة APL",
+  "description": "مكتبة dataclass_extensions للغة APL. كلمات عربية للغة APL تلف حزمة dataclass_extensions.",
+  "entry": "dataclass_extensions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dataclass-extensions"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dataclass_extensions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dataclass_extensions"
+}
